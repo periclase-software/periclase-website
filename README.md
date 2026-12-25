@@ -28,6 +28,8 @@ To see the 404 page, open <http://localhost:8000/404.html>. A wrong address show
 | `css/components.css` | The dock, app grid, screenshots, feature cards, and so on |
 | `images/`, `fonts/` | Everything the pages load |
 | `_templates/app-page.html` | The full layout for an app's page. Not part of the published site. |
+| `CNAME` | Connects the site to periclasesoftware.com. Don't delete it. |
+| `_config.yml` | Keeps this README off the published site |
 
 A folder's `index.html` is what shows at that folder's address, so `contact/index.html` is `periclasesoftware.com/contact/`.
 
@@ -68,27 +70,11 @@ Keep the `view-transition-name` the same on the home page and the app's page. It
 
 Every page has its own copy of the header and footer. When you change one, make the same change in every `index.html`, `404.html`, and `_templates/app-page.html`. If the site grows past about ten pages, a tool such as Eleventy can share them instead.
 
-## Publish with GitHub Pages
+## Publish changes
 
-After it's set up, every push to `main` updates the live site, usually within a few minutes.
+Push to `main`, and GitHub Pages updates [periclasesoftware.com](https://periclasesoftware.com), usually within a few minutes.
 
-### First time
-
-1. Push this repository to GitHub as a public repository.
-2. On GitHub, go to Settings > Pages. Under "Build and deployment", choose "Deploy from a branch", then `main` and `/ (root)`.
-3. Review the site at the `github.io` address it gives you. Only the 404 page looks wrong there. It works once the site is on its own domain.
-
-### Move the domain
-
-Do these in order. GitHub warns that changing the DNS first could let someone else use the domain.
-
-1. In your GitHub account settings, go to Pages and [verify the domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages).
-2. In the repository's Settings > Pages, set the custom domain to `periclasesoftware.com`. GitHub adds a file named `CNAME` to the repository, so pull before your next change.
-3. At the company that manages the domain, [point its website records at GitHub](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), for both `periclasesoftware.com` and `www`. This can take up to 24 hours.
-4. Back in Settings > Pages, turn on "Enforce HTTPS" when it becomes available.
-5. Check `/`, `/privacy-policy`, and `/contact` before closing the previous website.
-
-Leave the domain's MX record and its existing TXT records alone, because they run the company's email. Keep `/privacy-policy` working, because the apps link to it.
+Keep `/privacy-policy` working, because the apps link to it.
 
 ## License
 
