@@ -1,0 +1,4 @@
+# Settings for GitHub Pages. Folders that start with an underscore, such as
+# _templates, are left out of the published site automatically.
+exclude:
+  - README.md
